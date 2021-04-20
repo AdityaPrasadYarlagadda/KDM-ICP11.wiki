@@ -32,6 +32,6 @@ After traing the model we got accuracy 65%
 From the below images we can see prediction for first 12 images.
 ![](https://github.com/AdityaPrasadYarlagadda/KDM-ICP11/blob/main/Documents/img7.PNG)
 
-youtube link
+[Youtube](https://youtu.be/DpBOpCY6hf8)
  
 
